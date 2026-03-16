@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.librerias.HelloController"
+            prefWidth="700" prefHeight="500">
+
+    <top> <!-- Barra superior con estilo de BootstrapFX -->
+        <HBox styleClass="navbar,navbar-default"
+              spacing="15" style="-fx-padding: 10;">
+            <Label text="Demo Librerías JavaFX"
+                   styleClass="navbar-brand"/>
+            <HBox fx:id="iconBar" spacing="15"
+                  alignment="CENTER_RIGHT"
+                  HBox.hgrow="ALWAYS"/>
+        </HBox>
+    </top>
+
+    <center> <!-- Contenido central: formulario FormsFX -->
+        <ScrollPane fitToWidth="true"
+                    style="-fx-padding: 20;">
+            <VBox fx:id="formContainer"
+                  spacing="10"
+                  style="-fx-padding: 20;"/>
+        </ScrollPane>
+    </center>
+
+    <bottom> <!-- Pie de página con botones BootstrapFX -->
+        <HBox spacing="10"
+              style="-fx-padding: 10;"
+              alignment="CENTER_RIGHT"
+              styleClass="panel-footer">
+            <Label fx:id="statusLabel"
+                   style="-fx-text-fill: #555;"
+                   HBox.hgrow="ALWAYS"/>
+            <Button text="Limpiar"
+                    styleClass="btn,btn-default"
+                    onAction="#handleLimpiar"/>
+            <Button text="Guardar"
+                    styleClass="btn,btn-primary"
+                    onAction="#handleGuardar"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>
